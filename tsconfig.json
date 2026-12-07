@@ -27,5 +27,8 @@
     {
       "path": "./tsconfig.spec.json"
     }
-  ]
+  ],
+    "paths": {
+        "@app/components": ["./src/app/components/index.ts"]
+    }
 }
